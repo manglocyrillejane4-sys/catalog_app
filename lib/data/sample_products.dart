@@ -1,0 +1,68 @@
+import '../models/product.dart';
+
+const List<Product> sampleProducts = [
+  Product(
+    id: '1',
+    name: 'Wireless Headphones',
+    price: 1299.00,
+    category: 'Electronics',
+    imagePath: 'assets/images/headphone.avif',
+    description: 'High-quality wireless headphones with active noise cancellation and deep bass.',
+  ),
+  Product(
+    id: '2',
+    name: 'Smart Watch',
+    price: 2499.00,
+    category: 'Electronics',
+    imagePath: 'assets/images/Smart Watch.jpg',
+    description: 'Feature-packed smart watch with fitness tracking and notifications.',
+  ),
+  Product(
+    id: '3',
+    name: 'Backpack',
+    price: 899.00,
+    category: 'Accessories',
+    imagePath: 'assets/images/Backpack.jpg',
+    description: 'Durable and spacious everyday backpack with multiple compartments.',
+  ),
+  Product(
+    id: '4',
+    name: 'Running Shoes',
+    price: 1799.00,
+    category: 'Footwear',
+    imagePath: 'assets/images/Running Shoes.webp',
+    description: 'Lightweight and comfortable running shoes designed for maximum performance.',
+  ),
+  Product(
+    id: '5',
+    name: 'Water Bottle',
+    price: 349.00,
+    category: 'Accessories',
+    imagePath: 'assets/images/Water Bottle.png',
+    description: 'Insulated stainless steel water bottle to keep your drinks cold or hot.',
+  ),
+  Product(
+    id: '6',
+    name: 'Mechanical Keyboard',
+    price: 2199.00,
+    category: 'Electronics',
+    imagePath: 'assets/images/Mechanical Keyboard.jpg',
+    description: 'RGB backlit mechanical keyboard with tactile switches for fast typing.',
+  ),
+  Product(
+    id: '7',
+    name: 'Sunglasses',
+    price: 649.00,
+    category: 'Accessories',
+    imagePath: 'assets/images/Sunglasses.webp',
+    description: 'Stylish sunglasses with UV protection for sunny days outdoors.',
+  ),
+  Product(
+    id: '8',
+    name: 'Desk Lamp',
+    price: 799.00,
+    category: 'Home',
+    imagePath: 'assets/images/Desk Lamp.jpg',
+    description: 'Adjustable LED desk lamp with multiple brightness levels and color modes.',
+  ),
+];
